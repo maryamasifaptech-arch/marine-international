@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marine International Agencies</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background: #0b3d91;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* NAV */
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+/* SECTIONS */
+.section {
+    background: white;
+    margin: 20px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 25px;
+    background: #0b3d91;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #062f6e;
+}
+
+/* DETAILS */
+#details {
+    display: none;
+    margin-top: 20px;
+}
+
+/* FORM */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    background: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🚢 Marine International</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to Marine International Agencies</h1>
+    <p>Your Trusted Global Shipping Partner</p>
+    <button onclick="showDetails()">Company Details</button>
+</div>
+
+<div class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        Marine International Agencies is a global shipping and logistics company
+        providing safe, fast, and affordable sea transportation services.
+    </p>
+
+    <div id="details">
+        <h3>Our Information</h3>
+        <ul>
+            <li>Worldwide Shipping Network</li>
+            <li>Import & Export Services</li>
+            <li>Port Handling & Warehousing</li>
+            <li>24/7 Customer Support</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section" id="services">
+    <h2>Our Services</h2>
+    <p>🚢 Sea Freight Shipping</p>
+    <p>📦 Cargo & Logistics</p>
+    <p>⚓ Port & Warehouse Management</p>
+    <p>🌍 International Trade Support</p>
+</div>
+
+<div class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea rows="4" id="message" placeholder="Your Message"></textarea>
+    <br><br>
+    <button onclick="sendMessage()">Send Message</button>
+</div>
+
+<footer>
+    <p>© 2026 Marine International Agencies | All Rights Reserved</p>
+</footer>
+
+<script>
+function showDetails() {
+    document.getElementById("details").style.display = "block";
+    window.location.href = "#about";
+}
+
+function sendMessage() {
+    alert("Thank you! Your message has been sent successfully.");
+}
+</script>
+
+</body>
+</html>
+
